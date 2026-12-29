@@ -58,9 +58,9 @@ export function SiteHeader() {
         className="wrap flex h-16 items-center justify-between gap-6"
       >
         <a href="#top" className="flex items-center gap-3">
-          <img src="/logo-light.webp" alt="" width={40} height={40} className="dark:hidden" />
-          <img src="/logo-dark.webp" alt="" width={40} height={40} className="hidden dark:block" />
-          <span className="text-xl font-bold tracking-[-0.04em]">HWVCI</span>
+          <img src="/logo-light.webp" alt="" draggable={false} width={40} height={40} className="dark:hidden" />
+          <img src="/logo-dark.webp" alt="" draggable={false} width={40} height={40} className="hidden dark:block" />
+          <span className="text-xl font-semibold tracking-[-0.055em]">HWVCI</span>
         </a>
 
         <div className="flex items-center gap-1 md:gap-8">
@@ -104,7 +104,7 @@ export function SiteHeader() {
             onClick={() => setOpen(!open)}
             aria-expanded={open}
             aria-controls="mobile-menu"
-            className="h-11 px-2 font-semibold md:hidden"
+            className="h-11 px-2 font-medium md:hidden"
           >
             {open ? 'Close' : 'Menu'}
           </button>
@@ -121,7 +121,7 @@ export function SiteHeader() {
             <a
               href={`#${link.id}`}
               onClick={() => setOpen(false)}
-              className="block py-3 text-2xl font-semibold tracking-[-0.03em]"
+              className="block py-3 text-2xl font-medium tracking-[-0.05em]"
             >
               {link.label}
             </a>

@@ -44,19 +44,32 @@
     color: var(--foreground);
     font-size: 1.0625rem;
     line-height: 1.6;
-    letter-spacing: -0.014em;
+    letter-spacing: -0.025em;
     -webkit-font-smoothing: antialiased;
   }
   h1,
   h2,
   h3 {
-    font-weight: 650;
-    line-height: 1.1;
-    letter-spacing: -0.04em;
+    font-weight: 500;
+    line-height: 1.08;
+    letter-spacing: -0.055em;
     text-wrap: balance;
+  }
+  h3 {
+    letter-spacing: -0.045em;
+  }
+  p {
+    text-wrap: pretty;
   }
   button {
     cursor: pointer;
+  }
+  /* Photos are for looking at only: no dragging, selecting or long-press menu. */
+  img {
+    pointer-events: none;
+    user-select: none;
+    -webkit-user-drag: none;
+    -webkit-touch-callout: none;
   }
   :focus-visible {
     outline: 3px solid currentColor;
@@ -83,7 +96,7 @@
   }
 
   .section-title {
-    font-size: clamp(2rem, 1.6rem + 1.6vw, 3rem);
+    font-size: clamp(2.25rem, 1.7rem + 2.2vw, 3.75rem);
   }
 
   .text-link {

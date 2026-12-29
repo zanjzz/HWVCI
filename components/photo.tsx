@@ -35,6 +35,7 @@ export function Photo({
       loading={priority ? 'eager' : 'lazy'}
       fetchPriority={priority ? 'high' : 'auto'}
       decoding="async"
+      draggable={false}
       className={className}
     />
   )

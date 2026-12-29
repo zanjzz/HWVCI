@@ -4,6 +4,8 @@ import './globals.css'
 
 const inter = Inter({
   subsets: ['latin'],
+  // Optical size switches to the finer display cut at large sizes
+  axes: ['opsz'],
   variable: '--font-inter',
   display: 'swap',
 })

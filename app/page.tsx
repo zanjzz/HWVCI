@@ -16,7 +16,7 @@ function Hero() {
     <section className="flap navy-surface text-white">
       <div className="relative grid lg:min-h-[min(46rem,calc(100svh-4rem))] lg:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)]">
         <div className="flex flex-col justify-center px-5 py-12 md:px-10 lg:pt-16 lg:pb-32 lg:pl-[max(2.5rem,calc((100vw-76rem)/2+2.5rem))]">
-          <h1 className="hero-title text-[clamp(2.25rem,1.55rem+2.5vw,4rem)] leading-[1.03]">
+          <h1 className="hero-title text-[clamp(2.5rem,1.6rem+2.9vw,4.75rem)] leading-[0.98] tracking-[-0.065em]">
             House of Worship with Vision Church International
           </h1>
           <p className="hero-rise mt-7 max-w-[30rem] text-xl leading-snug text-white/85">
@@ -26,14 +26,14 @@ function Hero() {
             <a
               href={mapLink(mainBranch.address)}
               {...external}
-              className="press rounded-md bg-white px-6 py-3 font-semibold text-[#06173a] hover:bg-[#dbe6fb]"
+              className="press rounded-md bg-white px-6 py-3 font-medium text-[#06173a] hover:bg-[#dbe6fb]"
             >
               Get directions
             </a>
             <a
               href={links.messenger}
               {...external}
-              className="py-3 font-semibold underline underline-offset-4 hover:decoration-2"
+              className="py-3 font-medium underline underline-offset-4 hover:decoration-2"
             >
               Message us
             </a>
@@ -111,7 +111,7 @@ function Services() {
           />
           <div>
             <h3 className="text-3xl">Sunday Service</h3>
-            <p className="mt-3 text-xl font-semibold">Sundays, 9:30&nbsp;AM to 12:00&nbsp;PM</p>
+            <p className="mt-3 text-xl font-medium">Sundays, 9:30&nbsp;AM to 12:00&nbsp;PM</p>
             <p className="mt-2 text-quiet">
               Singing, prayer and a message from the Bible. If you only come to
               one thing, come to this.
@@ -132,7 +132,7 @@ function Services() {
                 className="unfold aspect-[16/10] w-full rounded-md object-cover"
               />
               <h3 className="mt-5 text-2xl">{g.title}</h3>
-              <p className="mt-2 font-semibold">{g.when}</p>
+              <p className="mt-2 font-medium">{g.when}</p>
               <p className="mt-1 text-quiet">{g.description}</p>
             </li>
           ))}
@@ -140,7 +140,7 @@ function Services() {
 
         <div className="mt-14 max-w-[40rem]">
           <h3 className="text-2xl">Morning Prayer</h3>
-          <p className="mt-2 font-semibold">Saturdays, 6:00 AM, online</p>
+          <p className="mt-2 font-medium">Saturdays, 6:00 AM, online</p>
           <p className="mt-1 text-quiet">
             We start Saturday by praying together from home.{' '}
             <a href={links.messenger} {...external} className="text-link">
@@ -211,7 +211,7 @@ function Branches() {
             <a
               href={mapLink(mainBranch.address)}
               {...external}
-              className="text-link mt-4 inline-block font-semibold"
+              className="text-link mt-4 inline-block font-medium"
             >
               Open in Google Maps
             </a>
@@ -235,7 +235,7 @@ function Branches() {
                       className="aspect-[4/3] w-28 shrink-0 rounded-md object-cover sm:w-32"
                     />
                     <div className="min-w-0">
-                      <h4 className="text-xl font-semibold">{b.name}</h4>
+                      <h4 className="text-xl font-medium">{b.name}</h4>
                       {b.address ? (
                         <a href={mapLink(b.address)} {...external} className="text-link">
                           {b.address}
@@ -271,7 +271,7 @@ function Faq() {
         <div>
           {faqs.map((f) => (
             <details key={f.question} className="faq group border-b border-quiet/30">
-              <summary className="flex cursor-pointer list-none items-center justify-between gap-6 py-5 text-xl font-semibold [&::-webkit-details-marker]:hidden">
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-6 py-5 text-xl font-medium [&::-webkit-details-marker]:hidden">
                 {f.question}
                 <svg
                   viewBox="0 0 16 10"
@@ -304,7 +304,7 @@ function Footer() {
           Messenger is the easiest way to reach us. For news and photos, follow
           us on Facebook or Instagram.
         </p>
-        <ul className="mt-8 flex flex-col gap-x-10 gap-y-3 text-2xl font-semibold sm:flex-row">
+        <ul className="mt-8 flex flex-col gap-x-10 gap-y-3 text-2xl font-medium sm:flex-row">
           <li>
             <a href={links.messenger} {...external} className="underline underline-offset-4 hover:decoration-2">Messenger</a>
           </li>
@@ -316,7 +316,7 @@ function Footer() {
           </li>
         </ul>
         <div className="mt-16 flex items-center gap-4 text-base text-white/80">
-          <img src="/logo-dark.webp" alt="" width={48} height={48} loading="lazy" />
+          <img src="/logo-dark.webp" alt="" draggable={false} width={48} height={48} loading="lazy" />
           <p>
             © {new Date().getFullYear()} House of Worship with Vision Church
             International
