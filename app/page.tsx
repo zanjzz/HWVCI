@@ -13,33 +13,33 @@ const external = { target: '_blank', rel: 'noopener noreferrer' }
 
 function Hero() {
   return (
-    <section className="flap bg-navy text-white">
-      <div className="grid lg:min-h-[min(46rem,calc(100svh-4rem))] lg:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)]">
+    <section className="flap navy-surface text-white">
+      <div className="relative grid lg:min-h-[min(46rem,calc(100svh-4rem))] lg:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)]">
         <div className="flex flex-col justify-center px-5 py-12 md:px-10 lg:pt-16 lg:pb-32 lg:pl-[max(2.5rem,calc((100vw-76rem)/2+2.5rem))]">
-          <h1 className="text-[clamp(2.6rem,1.9rem+3vw,4.25rem)] leading-none">
+          <h1 className="hero-title text-[clamp(2.25rem,1.55rem+2.5vw,4rem)] leading-[1.03]">
             House of Worship with Vision Church International
           </h1>
-          <p className="mt-8 text-2xl leading-snug">
+          <p className="hero-rise mt-7 max-w-[30rem] text-xl leading-snug text-white/85">
             Join us on Sundays, 9:30 AM to 12:00&nbsp;PM, in Putatan, Muntinlupa.
           </p>
-          <div className="mt-8 flex flex-wrap items-center gap-x-7 gap-y-4">
+          <div className="hero-rise mt-8 flex flex-wrap items-center gap-x-7 gap-y-4 [--delay:90ms]">
             <a
               href={mapLink(mainBranch.address)}
               {...external}
-              className="rounded-md bg-white px-6 py-3 font-bold text-[#06173a] hover:bg-[#dbe6fb]"
+              className="press rounded-md bg-white px-6 py-3 font-semibold text-[#06173a] hover:bg-[#dbe6fb]"
             >
               Get directions
             </a>
             <a
               href={links.messenger}
               {...external}
-              className="py-3 font-bold underline underline-offset-4 hover:decoration-2"
+              className="py-3 font-semibold underline underline-offset-4 hover:decoration-2"
             >
               Message us
             </a>
           </div>
         </div>
-        <div className="relative aspect-[4/3] sm:aspect-[3/2] lg:aspect-auto">
+        <div className="relative overflow-hidden aspect-[4/3] sm:aspect-[3/2] lg:aspect-auto">
           <Photo
             name="congregation"
             widths={[640, 1080, 1600]}
@@ -47,7 +47,7 @@ function Hero() {
             height={1066}
             sizes="(min-width: 1024px) 54vw, 100vw"
             alt="The Muntinlupa congregation, from kids to grandparents, gathered for a group photo"
-            className="absolute inset-0 size-full object-cover"
+            className="hero-photo absolute inset-0 size-full object-cover"
             priority
           />
         </div>
@@ -85,7 +85,7 @@ function About() {
           height={788}
           sizes="(min-width: 1216px) 536px, (min-width: 768px) 45vw, 100vw"
           alt="A preacher speaking to the congregation with a microphone in hand"
-          className="aspect-[4/3] w-full rounded-md object-cover"
+          className="unfold aspect-[4/3] w-full rounded-md object-cover"
         />
       </div>
     </section>
@@ -94,7 +94,7 @@ function About() {
 
 function Services() {
   return (
-    <section id="services" className="bg-tint py-16 md:py-24">
+    <section id="services" className="tint-surface py-16 md:py-24">
       <div className="wrap">
         <h2 className="section-title">When we meet</h2>
         <p className="mt-3 text-quiet">These are the times at our Muntinlupa branch.</p>
@@ -107,11 +107,11 @@ function Services() {
             height={900}
             sizes="(min-width: 1216px) 650px, (min-width: 768px) 58vw, 100vw"
             alt="People standing and singing during a Sunday service"
-            className="h-auto w-full rounded-md"
+            className="unfold h-auto w-full rounded-md"
           />
           <div>
-            <h3 className="text-4xl">Sunday Service</h3>
-            <p className="mt-3 text-xl font-bold">Sundays, 9:30 AM to 12:00 PM</p>
+            <h3 className="text-3xl">Sunday Service</h3>
+            <p className="mt-3 text-xl font-semibold">Sundays, 9:30&nbsp;AM to 12:00&nbsp;PM</p>
             <p className="mt-2 text-quiet">
               Singing, prayer and a message from the Bible. If you only come to
               one thing, come to this.
@@ -129,10 +129,10 @@ function Services() {
                 height={g.photo.height}
                 sizes="(min-width: 1216px) 357px, (min-width: 768px) 30vw, 100vw"
                 alt={g.alt}
-                className="aspect-[16/10] w-full rounded-md object-cover"
+                className="unfold aspect-[16/10] w-full rounded-md object-cover"
               />
               <h3 className="mt-5 text-2xl">{g.title}</h3>
-              <p className="mt-2 font-bold">{g.when}</p>
+              <p className="mt-2 font-semibold">{g.when}</p>
               <p className="mt-1 text-quiet">{g.description}</p>
             </li>
           ))}
@@ -140,7 +140,7 @@ function Services() {
 
         <div className="mt-14 max-w-[40rem]">
           <h3 className="text-2xl">Morning Prayer</h3>
-          <p className="mt-2 font-bold">Saturdays, 6:00 AM, online</p>
+          <p className="mt-2 font-semibold">Saturdays, 6:00 AM, online</p>
           <p className="mt-1 text-quiet">
             We start Saturday by praying together from home.{' '}
             <a href={links.messenger} {...external} className="text-link">
@@ -178,7 +178,7 @@ function Gallery() {
                   ? '(min-width: 768px) 60vw, 100vw'
                   : '(min-width: 768px) 45vw, 50vw'
               }
-              className="absolute inset-0 size-full object-cover"
+              className="drift absolute inset-0 size-full object-cover"
             />
           </div>
         ))}
@@ -189,7 +189,7 @@ function Gallery() {
 
 function Branches() {
   return (
-    <section id="branches" className="bg-tint py-16 md:py-24">
+    <section id="branches" className="tint-surface py-16 md:py-24">
       <div className="wrap">
         <h2 className="section-title">Our branches</h2>
 
@@ -201,17 +201,17 @@ function Branches() {
             height={421}
             sizes="(min-width: 1216px) 650px, (min-width: 768px) 58vw, 100vw"
             alt="The Muntinlupa branch seen from the street, a yellow two-storey building beside a gate"
-            className="aspect-[16/9] w-full rounded-md object-cover"
+            className="unfold aspect-[16/9] w-full rounded-md object-cover"
           />
           <div>
-            <h3 className="text-4xl">Muntinlupa</h3>
+            <h3 className="text-3xl">Muntinlupa</h3>
             <p className="mt-1 text-quiet">Main branch</p>
             <p className="mt-4">{mainBranch.address}</p>
-            <p>Sundays, 9:30 AM to 12:00 PM</p>
+            <p>Sundays, 9:30&nbsp;AM to 12:00&nbsp;PM</p>
             <a
               href={mapLink(mainBranch.address)}
               {...external}
-              className="text-link mt-4 inline-block font-bold"
+              className="text-link mt-4 inline-block font-semibold"
             >
               Open in Google Maps
             </a>
@@ -235,7 +235,7 @@ function Branches() {
                       className="aspect-[4/3] w-28 shrink-0 rounded-md object-cover sm:w-32"
                     />
                     <div className="min-w-0">
-                      <h4 className="text-xl font-bold">{b.name}</h4>
+                      <h4 className="text-xl font-semibold">{b.name}</h4>
                       {b.address ? (
                         <a href={mapLink(b.address)} {...external} className="text-link">
                           {b.address}
@@ -270,8 +270,8 @@ function Faq() {
         <h2 className="section-title">Before you visit</h2>
         <div>
           {faqs.map((f) => (
-            <details key={f.question} className="group border-b border-quiet/30">
-              <summary className="flex cursor-pointer list-none items-center justify-between gap-6 py-5 text-xl font-bold [&::-webkit-details-marker]:hidden">
+            <details key={f.question} className="faq group border-b border-quiet/30">
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-6 py-5 text-xl font-semibold [&::-webkit-details-marker]:hidden">
                 {f.question}
                 <svg
                   viewBox="0 0 16 10"
@@ -281,7 +281,7 @@ function Faq() {
                   stroke="currentColor"
                   strokeWidth="2.5"
                   aria-hidden="true"
-                  className="shrink-0 group-open:rotate-180"
+                  className="shrink-0 transition-transform duration-300 group-open:rotate-180"
                 >
                   <path d="M1 1l7 7 7-7" />
                 </svg>
@@ -297,14 +297,14 @@ function Faq() {
 
 function Footer() {
   return (
-    <footer id="contact" className="bg-navy py-16 text-white md:py-20">
+    <footer id="contact" className="navy-surface py-16 text-white md:py-20">
       <div className="wrap">
         <h2 className="section-title">Get in touch</h2>
         <p className="mt-4 max-w-[36rem]">
           Messenger is the easiest way to reach us. For news and photos, follow
           us on Facebook or Instagram.
         </p>
-        <ul className="mt-8 flex flex-col gap-x-10 gap-y-3 text-2xl font-bold sm:flex-row">
+        <ul className="mt-8 flex flex-col gap-x-10 gap-y-3 text-2xl font-semibold sm:flex-row">
           <li>
             <a href={links.messenger} {...external} className="underline underline-offset-4 hover:decoration-2">Messenger</a>
           </li>

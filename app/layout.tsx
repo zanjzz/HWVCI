@@ -1,11 +1,10 @@
 import type { Metadata } from 'next'
-import { Alegreya_Sans } from 'next/font/google'
+import { Inter } from 'next/font/google'
 import './globals.css'
 
-const alegreyaSans = Alegreya_Sans({
+const inter = Inter({
   subsets: ['latin'],
-  weight: ['400', '700', '800'],
-  variable: '--font-alegreya-sans',
+  variable: '--font-inter',
   display: 'swap',
 })
 
@@ -27,7 +26,7 @@ const themeScript = `try{if(localStorage.getItem('darkMode')==='true')document.d
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={alegreyaSans.variable} suppressHydrationWarning>
+    <html lang="en" className={inter.variable} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
